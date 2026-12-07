@@ -1,0 +1,41 @@
+# Locally installed dependencies and Python environments
+.packages/
+.venv/
+venv/
+env/
+pytorch_env/
+.conda/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Download caches and local datasets
+.cache/
+datasets/
+
+# Downloaded / trained model weights and extracted features
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+checkpoints/
+weights/
+runs/
+wandb/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# macOS files
+.DS_Store
+._*
